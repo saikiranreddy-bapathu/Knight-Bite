@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight Bite</title>
+    <style>
+        body{
+            margin: 0px;
+           
+            
+        }
+        img{
+            width: 100px;
+            height: 90px;
+        }
+        a{
+            justify-content: space-between;
+            text-decoration: none;
+            color: rgb(255, 255, 255); 
+            padding: 25px;
+            font-family: sans-serif;
+             
+        }
+        header{
+            background-color:rgb(0, 0, 0, 0.5);
+            border-radius: 2px;
+            height: 90px;
+            width: 100%;
+            position: fixed;
+            
+        }
+        div{
+            position: absolute;
+            right: 100px;
+            top: 40px;
+            font-size: 20px;
+        }
+        
+      .m{
+        height: 750px;
+        width: 100%;
+        background-image: url('https://t3.ftcdn.net/jpg/15/02/67/16/360_F_1502671642_n8shmQOo9oK8hbUejKbRj7vemNSQJzRo.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      
+      .v{
+        position: absolute;
+        top: 300px;
+        right: 830px;
+        font-size: 50px;
+        color: white;
+        font-family: 'Kaushan Script', cursive;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        
+         }
+      .img{
+        position: absolute;
+        top: 450px;
+        right: 900px;
+        width: 200px;
+        height: 60px;
+    }
+       .img:hover{
+        transform: scale(1.2);
+        transition: 0.3s;
+       } 
+       .e{
+         position: absolute;
+        top: 423px;
+        left: 150px;
+        width: 200px;
+        height: 115px;
+    }
+    .e:hover{
+        transform: scale(1.2);
+        transition: 0.3s;
+    }
+    .l{
+        height: 600px;
+        width: 100%;
+    }
+    .b{
+        position: absolute;
+        top: 750px;
+        left: 650px;
+        color: rgb(0, 0, 0);
+        font-family: 'Kaushan Script', cursive;
+        font-size:50px;
+        
+    }
+    .z{
+        height: 900px;
+        width: 100%;
+        background-image: url('https://nrzl4apc.knight-bite.com/main/res/index/banner-1.webp');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .x{
+        height: 900px;
+        width: 100%;
+        background-image: url('https://nrzl4apc.knight-bite.com/main/res/index/banner-2.webp');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+   .q{
+    position: absolute;
+    left: 200px;
+    top: 1700px;
+    font-family:  'Lobster', cursive;
+    font-size:80px;
+    font-weight:bolder;
+    color: white;
+    text-shadow: 2px 2px 2px black;
+   }
+   .s{
+    position: absolute;
+    left: 100px;
+    top: 2500px;
+    font-family:  'Lobster', cursive;
+    font-size:100px;
+    font-weight:bolder;
+    color: white;
+    text-shadow: 2px 2px 2px black;
+   }
+   .d{
+    position: absolute;
+    left: 280px;
+    top: 2650px;
+    font-family:  'Lobster', cursive;
+    font-size:100px;
+    font-weight:bolder;
+    color: white;
+    text-shadow: 2px 2px 2px black;
+   }
+   .f{
+    position: absolute;
+    left: 650px;
+    top: 3000px;
+    font-family: sans-serif;
+    color: white;
+   background-color:rgb(120, 120, 120,0.0);
+   border: 2px solid white;
+   border-radius: 40px;
+   padding-top: 5px;
+   padding-bottom: 5px;
+   padding-left: 15px;
+   padding-right: 15px;
+   text-shadow: 1px 1px black;
+   font-size: 30px;
+   text-align: center;
+   }
+   .f:hover{
+    transform: scale(1.1);
+    transition: 0.1s;
+   }
+   .para{
+    position: absolute;
+    top: 1200px;
+    left: 90px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    font-weight: lighter;
+    font-family: sans-serif;
+    
+   }
+   footer{
+    height: 700px;
+    width: 100%;
+   }
+   .with{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    position: absolute;
+    left: 560px;
+    top: 3150px;
+    font-size: 50px;
+    color: rgb(91, 89, 89);
+   }
+   .cont{
+    font-family: sans-serif;
+    position: absolute;
+    left: 80px;
+    top: 3250px;
+    font-size: 30px;
+    color: rgb(135, 133, 133);
+
+   }
+   .mail{
+    position: absolute;
+    left: 80px;
+    top: 3320px;
+    height: 30px;
+    width: 30px;
+
+   }
+   .gmail{
+    position: absolute;
+    left: 125px;
+    top: 3305px;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 100;
+    color: rgb(0, 0, 0,0.8);
+
+   }
+   .phone{
+    position: absolute;
+    left: 80px;
+    top: 3370px;
+    height: 30px;
+    width: 30px;
+   }
+   .call{
+    position: absolute;
+    left: 125px;
+    top: 3350px;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: 100;
+    color: rgb(0, 0, 0,0.8);
+   }
+   .avai{
+    position: absolute;
+    top: 3395px;
+    left: 130px;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: rgb(0, 0, 0,0.8);
+   }
+   .head{
+    position: absolute;
+    left: 80px;
+    top: 3500px;
+    font-size: 30px;
+    font-family: sans-serif;
+    color: rgb(135, 133, 133);
+
+   }
+   .manga{
+    position: absolute;
+    left: 80px;
+    top: 3550px;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: rgb(0, 0, 0,0.8);
+    
+   }
+   .quick{
+    font-family: sans-serif;
+    position: absolute;
+    left: 500px;
+    top: 3250px;
+    font-size: 30px;
+    color: rgb(135, 133, 133);
+   }
+   .dev{
+    font-family: sans-serif;
+    position: absolute;
+    left: 500px;
+    top: 3300px;
+    font-size: 23px;
+    color: rgba(255, 0, 0, 0.8);
+
+   }
+   .priv{
+     font-family: sans-serif;
+    position: absolute;
+    left: 500px;
+    top: 3340px;
+    font-size: 23px;
+    color: rgba(255, 0, 0, 0.8);
+   }
+   .caree{
+     font-family: sans-serif;
+    position: absolute;
+    left: 525px;
+    top: 3405px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.8);
+   }
+   .franc{
+     font-family: sans-serif;
+    position: absolute;
+    left: 500px;
+    top: 3420px;
+    font-size: 23px;
+    color: rgba(255, 0, 0, 0.8);
+   }
+   .loca{
+    font-family: sans-serif;
+    position: absolute;
+    left: 500px;
+    top: 3500px;
+    font-size: 30px;
+    color: rgb(135, 133, 133);
+   }
+   .bengu{
+    position: absolute;
+    left: 520px;
+    top: 3580px;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: rgb(0, 0, 0,0.8);
+   }
+   .parag{
+    font-family: sans-serif;
+    position: absolute;
+    left: 900px;
+    top: 3250px;
+    color: rgb(0, 0, 0,0.8);
+    font-size: 20px;
+   }
+    .mailadd{
+        position: absolute;
+        left: 900px;
+        top: 3420px;
+        font-size: 20px;
+        border-radius: 30px;
+        padding-top: 20px;
+        padding-right: 48px;
+        padding-bottom: 20px;
+        padding-left: 20px;
+        height: 20px;
+        width: 300px;
+    }
+    .fol{
+        position: absolute;
+        left: 900px;
+        top: 3500px;
+        font-size: 30px;
+    color: rgb(135, 133, 133);
+      font-family: sans-serif;
+    }
+    .dimg{
+        position: absolute;
+        top: 3550px;
+        left: 870px;
+        display: flex;
+
+    }
+    .inst:hover{
+        transform: scale(1.2);
+        transition: 0.1s;
+    }
+    .face:hover{
+         transform: scale(1.2);
+        transition: 0.1s;
+    }
+     .twi:hover{
+         transform: scale(1.2);
+        transition: 0.1s;
+    }
+     .link:hover{
+         transform: scale(1.2);
+        transition: 0.1s;
+    }
+     .you:hover{
+         transform: scale(1.2);
+        transition: 0.1s;
+    }
+    .blog{
+        position: absolute;
+        top: 3740px;
+        left: 700px;
+        height: 80px;
+        width: 80px;
+    }
+    .zlog{
+        position: absolute;
+        top: 3760px;
+        left: 800px;
+        height: 40px;
+        width: 40px;
+    }
+    .copy{
+        position: absolute;
+        height: 40px;
+        width: 100%;
+        background-color: rgb(255, 2, 162,0.5);
+        position: absolute;
+        top: 3800px;
+        text-align: center;
+        color: white;
+        font-weight: 30px;
+        padding-top: 20px;
+    }
+   .play{
+      position: absolute;
+      top: 3420px;
+      left: 1220px;
+      height: 63px;
+      width: 50px;
+     border-radius: 0px 30px 30px 0px;
+     color: white;
+     background: rgb(255, 0, 149,0.7);
+     padding-right: 10px;
+      
+   }
+        
+       
+    </style>
+</head>
+<body>
+    
+    <header>
+        <img src="https://www.uengage.in/images/addo/logos/logo-18152-1685610797.jpeg">
+        <div>
+        <a   href="">Home</a>
+        <a   href="https://www.knight-bite.com/pages/about.html">About</a>
+        <a   href="https://www.knight-bite.com/pages/menu.html">Menu</a>
+        <a   href="https://www.knight-bite.com/pages/franchise.html">Franchise</a>
+        </div>
+    </header>
+    <section class="m">
+         <h1 class="v">Order Late Night Meals</h1>
+        <a href="https://play.google.com/store/apps/details?id=com.axndxsoftwarehub.knightbite&hl=en"><img class="img" src="https://nrzl4apc.knight-bite.com/main/res/index/google-play-badge.svg"  alt=""></a>
+        <a href="https://apps.apple.com/in/app/knight-bite-order-food-online/id1387840512"><img src="https://www.pngall.com/wp-content/uploads/15/App-Store-Logo-PNG-Free-Image.png" class="e" alt=""></a>
+    </section>
+    
+    <section class="l">
+        <h1 class="b">Features</h1>
+        <div class="para">
+            <p>Late Night Dellivery <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Till 4am</p>
+            <p>Order On App Or <br>Call 080-4710607</p>
+            <p>Delivery within <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 40 Mins</p>
+            <p>Food For Every Kind <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Of Hunger</p>
+            <p>Place Bulk Orders <br>&nbsp;&nbsp;&nbsp;&nbsp; Through App</p>
+        </div>
+        
+            <img src="https://www.knight-bite.com/res/index/feature-1.svg" alt="" style="position: absolute;left: 100px;top: 950px;height: 250px;width: 250px;">
+            <img src="https://www.knight-bite.com/res/index/feature-2.svg" alt="" style="position: absolute;left: 350px;top: 950px;height: 250px;width: 250px;">
+            <img src="https://www.knight-bite.com/res/index/feature-3.svg" alt="" style="position: absolute;left: 600px;top: 950px;height: 250px;width: 250px;">
+            <img src="https://www.knight-bite.com/res/index/feature-4.svg" alt="" style="position: absolute;left: 900px;top: 950px;height: 250px;width: 250px;">
+            <img src="https://www.knight-bite.com/res/index/feature-5.svg" alt="" style="position: absolute;left: 1200px;top: 950px;height: 250px;width: 250px;">
+
+    </section>
+    <section class="z">
+        <h1 class="q">ENJOY FOOD, ENJOY LIFE</h1>
+
+    </section>
+    <section class="x">
+        <h1 class="s">BURGER, FRIES, SHAKES </h1>
+        <h1 class="d">AND MANY MORE</h1>
+        <a class="f" href="https://www.knight-bite.com/pages/menu.html">See Full Menu</a>
+
+    </section>
+    <footer>
+        <h1 class="with">Connect With Us</h1>
+        <h1 class="cont">Contact Us</h1>
+        <img class="mail" src="https://cdn-icons-png.flaticon.com/128/732/732200.png" alt="">
+        <p class="gmail">knightbiteixe@gmail.com</p>
+        <img class="phone" src="https://cdn-icons-png.flaticon.com/128/1/1257.png" alt="">
+        <p class="call">+91&nbsp;8047106107</p>
+        <p class="avai">Available from 7p.m to 4a.m</p>
+        <h1 class="head">Head Office</h1>
+        <p class="manga" >Mangaluru-575001</p>
+        <h1 class="quick">Quick Links</h1>
+            <a href="https://knight-bite.com/policies/" class="dev"><li>Delivery Policies</li></a>
+            <a href="https://knight-bite.com/policies/" class="priv"><li>Privacy Policies</li></a>
+            <li class="caree">Careers (Coming soon)</li>
+            <a href="https://www.knight-bite.com/pages/franchise.html" class="franc"><li>Franchise</li></a>
+            <h1 class="loca">Locations</h1>
+            <li class="bengu">Benguluru,Mangalore,<br>Manipal,Udupi</li>
+            <p class="parag">Enter your email address below to be the first to know everything <br><br> about us, where we’ll be next, and how you can come along! <br><br>
+Join us on our adventure.</p>
+<input type="mail" placeholder="Enteryour your Email Address" name="" id="" class="mailadd">
+<button class="play">➤</button>
+<h1 class="fol">Follow Us</h1>
+<div class="dimg">
+    <a href="https://www.instagram.com/knight_bite/"><img src="https://www.knight-bite.com/res/instagram.svg" class="inst" style="height: 50px; width: 50px;" alt=""></a>
+    <a href="https://www.facebook.com/knightbiteIndia/?_rdr"><img src="https://www.knight-bite.com/res/facebook.svg" class="face" alt="" style="height: 50px; width: 50px;"></a>
+    <a href="https://www.facebook.com/knightbiteIndia/?_rdr"><img src="https://www.knight-bite.com/res/twitter.svg" class="twi" alt="" style="height: 50px; width: 50px;"></a>
+    <a href="https://lu.linkedin.com/company/knightbite"><img src="https://www.knight-bite.com/res/linkedin.svg" class="link" alt="" style="height: 50px; width: 50px;"></a>
+    <a href="https://www.youtube.com/channel/UCbUM8v6bBtX8mcVFazJ9IQw"><img src="https://www.knight-bite.com/res/youtube.svg" class="you" alt="" style="height: 50px; width: 50px;"></a>
+</div>
+<img src="https://www.knight-bite.com/res/index/brand_logo-1_footer.svg" class="blog" alt="">
+<img src="https://www.knight-bite.com/res/index/brand_logo-2_footer.svg" class="zlog" alt="">
+<p class="copy">© Copyright 2026.Knight Bite.All Right Reserved</p>
+    </footer>
+    
+
+    
+</body>
+</html
